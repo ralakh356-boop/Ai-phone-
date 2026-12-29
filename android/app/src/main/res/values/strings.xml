@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">VIJAY AI PHONE</string>
+    <string name="tagline">Your Voice. Your Phone. Your Control.</string>
+    <string name="device_admin_label">VIJAY AI Screen Lock</string>
+    <string name="device_admin_desc">Allows VIJAY AI PHONE to lock the screen strictly when you explicitly confirm a Lock Screen action.</string>
+</resources>

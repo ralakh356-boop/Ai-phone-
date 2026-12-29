@@ -1,0 +1,49 @@
+# Web / Node
+node_modules/
+dist/
+coverage/
+
+# Android / Gradle build outputs & caches
+build/
+**/build/
+.gradle/
+**/.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local machine & IDE files
+local.properties
+**/local.properties
+.idea/
+**/.idea/
+*.iml
+**/*.iml
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+# Firebase, signing credentials, keystores & secrets (NEVER COMMIT)
+google-services.json
+**/google-services.json
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing.properties
+**/signing.properties
+keystore.properties
+**/keystore.properties
+secrets.properties
+**/secrets.properties
+*service-account*.json
+*firebase-adminsdk*.json
+.env*
+!.env.example
+
